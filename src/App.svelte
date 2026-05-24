@@ -3,7 +3,7 @@
     import Home from "./routes/Home.svelte";
     import Detail from "./routes/Detail.svelte";
 
-    router.base("/ts-svelte-for-beginners");
+    router.mode.hash();
 </script>
 
 <main>
